@@ -1,0 +1,17 @@
+{
+ "base": "https://github.com/Nickzintapadash/lexa-downloads/releases/download",
+ "versoes": [
+  {
+   "versao": "3.0.1",
+   "arquivo": "Lexa-Instalador-3.0.1.exe",
+   "tamanho": 106457459,
+   "data": "2026-12-19",
+   "novidades": [
+    "O Lexa agora é um aplicativo para Windows: abre na própria janela, com atalho na área de trabalho e no menu Iniciar.",
+    "Atualização automática: o Lexa procura versões novas ao abrir e a cada 4 horas, baixa sozinho e instala ao reiniciar.",
+    "Os dados ficam em Documentos\\Lexa\\dados e continuam depois de cada atualização ou reinstalação.",
+    "Não precisa instalar mais nada: o instalador já traz tudo o que o Lexa usa."
+   ]
+  }
+ ]
+}
